@@ -1,0 +1,23 @@
+{
+  "name": "application-monitoring",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.mjs",
+    "test": "node --test",
+    "check": "node --check src/server.mjs && node --check src/domain.mjs",
+    "ui": "vite --config vite.config.mjs",
+    "build:ui": "vite build --config vite.config.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
